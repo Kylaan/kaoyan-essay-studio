@@ -1,0 +1,50 @@
+{
+ "id": "g-1794921313396",
+ "at": 1794921313396,
+ "day": 5,
+ "score": 10,
+ "outOf": 10,
+ "band": "参考范文（非本人作答）",
+ "version": "教师范文",
+ "title": "2007 英一 小作文（范文）",
+ "essay": "Dear Sir or Madam,\nI am a third-year student who spends most evenings in the library, and I would like to suggest three changes.\nFirst, the reading rooms close at ten, which leaves students with evening classes less than an hour to work; keeping them open until midnight in exam weeks would let those students finish a chapter instead of packing up. Second, many first-years waste weeks looking for books the catalogue has already located; a short September induction would end that. Third, a monthly workshop on citation tools would save the staff from answering the same question every evening.\nThank you for considering these suggestions.\nYours sincerely,\nLi Ming",
+ "summary": "建议信骨架示范：身份具体到“几乎每晚在图书馆”（110 词）。三条建议各一个层面，每条都给出具体受益者与结果：读完一章／不再白找／馆员不必每晚重复回答。",
+ "notes": [
+  {
+   "quote": "I am a third-year student who spends most evenings in the library",
+   "problem": "身份不写“a student of our university”，写“几乎每晚在图书馆”——身份本身就是资格",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "the reading rooms close at ten, which leaves students with evening classes less than an hour to work",
+   "problem": "先摆事实（十点关门＋晚课），建议才有落点",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "would let those students finish a chapter instead of packing up",
+   "problem": "结果具体到“读完一章 vs 收拾东西”，不是 help a lot",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "a short September induction would end that",
+   "problem": "结果用短句收（end that），问题前面已说清",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "would save the staff from answering the same question every evening",
+   "problem": "受益者从学生换成馆员：三条建议不要都落在“学生更方便”",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "Thank you for considering these suggestions.",
+   "problem": "比 I would be grateful 更轻的收尾，二选一",
+   "fix": "",
+   "severity": "opt"
+  }
+ ]
+}

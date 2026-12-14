@@ -1,0 +1,20 @@
+# 安装成用户级常驻服务：
+#   cp deploy/essay-studio.service.example ~/.config/systemd/user/essay-studio.service
+#   改下面两处路径 → systemctl --user daemon-reload
+#   systemctl --user enable --now essay-studio
+[Unit]
+Description=Essay Studio - 考研英语写作工作流
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/ABSOLUTE/PATH/TO/essay-studio-kit
+ExecStart=/usr/bin/node server/index.mjs
+Restart=always
+RestartSec=2
+StandardOutput=append:/ABSOLUTE/PATH/TO/essay-studio-kit/server.log
+StandardError=append:/ABSOLUTE/PATH/TO/essay-studio-kit/server.log
+
+[Install]
+WantedBy=default.target

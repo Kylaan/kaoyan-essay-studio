@@ -1,0 +1,12 @@
+node_modules/
+web/dist/
+server.log
+data/tutor.token
+data/tutor.token.example
+uploads/
+*.zip
+
+# 批改记录：默认不入库，但保留两条演示
+data/grades/*.json
+!data/grades/g-1794833112190.json
+!data/grades/g-1794921313396.json

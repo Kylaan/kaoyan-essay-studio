@@ -1,0 +1,50 @@
+{
+ "id": "g-1794833112190",
+ "at": 1794833112190,
+ "day": 5,
+ "score": 10,
+ "outOf": 10,
+ "band": "参考范文（非本人作答）",
+ "version": "教师范文",
+ "title": "2023 英一 小作文（范文）",
+ "essay": "Notice\nAttention all students!\nProf. Smith's research project on campus sports activities needs one student assistant for its twenty-day data-collection stage. The assistant will help design a short questionnaire, record how many students attend each session, and enter the results into a spreadsheet. Applicants should be able to work six hours a week, be comfortable with basic data software, and be on campus at weekends, when most sessions take place.\nThose interested please scan the QR code below before November 30. Shortlisted students will be contacted for a ten-minute interview.\nLi Ming\nDecember 19, 2026",
+ "summary": "通知类小作文的骨架示范：招募与背景压进一句，职责用三个动词，要求三条可验证并带一个理由，末尾补后续流程。95 词。",
+ "notes": [
+  {
+   "quote": "Prof. Smith's research project on campus sports activities needs one student assistant",
+   "problem": "招募与背景合成一句，不单独写“本通知的目的是……”",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "The assistant will help design a short questionnaire, record how many students attend each session, and enter the results into a spreadsheet.",
+   "problem": "职责＝三个动词＋三个具体宾语；换成“协助日常工作”同字数零信息",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "Applicants should be able to work six hours a week, be comfortable with basic data software, and be on campus at weekends, when most sessions take place.",
+   "problem": "要求＝三条可验证条件，且最后一条带理由",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "Those interested please scan the QR code below before November 30.",
+   "problem": "报名＝动作＋期限，缺期限是常见失分点",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "Shortlisted students will be contacted for a ten-minute interview.",
+   "problem": "补一句后续流程，让通知像真的；模板不会教这句",
+   "fix": "",
+   "severity": "keep"
+  },
+  {
+   "quote": "for its twenty-day data-collection stage",
+   "problem": "略堆叠，可改 for a twenty-day data-collection stage",
+   "fix": "",
+   "severity": "opt"
+  }
+ ]
+}

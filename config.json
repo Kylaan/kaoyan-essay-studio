@@ -1,0 +1,10 @@
+{
+  "corpus": "knowledge",
+  "sessionFile": "demo/session.v4.jsonl.zstd",
+  "archiveSession": null,
+  "examDate": "2026-12-19",
+  "startDate": "2026-11-06",
+  "port": 5180,
+  "bind": ["127.0.0.1"],
+  "demo": true
+}

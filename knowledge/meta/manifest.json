@@ -1,0 +1,244 @@
+{
+  "generated": "2026-11-03T09:15:50+00:00",
+  "workspace": "/home/kylaan/CodeField/work/dsh-work/kaoyan-essay-corpus",
+  "notes": [
+    "9 份原件均已含可用文本层（pdftotext -layout 直接可读），无需 OCR。",
+    "02（ai归来…（无小作文））与 05 为同一文件（sha256 相同），只保留一份。",
+    "年份一律取「资料自己声明的版本」（内页 > 文件名），不是出版年；未标注的按内容判断（02 覆盖到 2025 真题）。"
+  ],
+  "books": [
+    {
+      "id": "01",
+      "file": "sources/01-大道至简Loru-小作文.pdf",
+      "title": "大道至简Loru 2026考研英语一 · 小作文",
+      "category": "小作文",
+      "year": "2026",
+      "pages": 58,
+      "bytes": 12098899,
+      "sha256": "4cd9d0483f2adfb6a7abcfde5440b1642eee645268e666a75fe7eb659f246e6c",
+      "text": "text/01-大道至简Loru-小作文.txt",
+      "text_chars": 46010,
+      "scope": "推荐/建议/邀请/通知(活动·事务·招募)/回复咨询 + 纪要·道歉·辞职·申请",
+      "outline": [
+        "练习时间建议",
+        "小作文格式",
+        "推荐信",
+        "建议信",
+        "邀请信",
+        "通知（4.1 活动 / 4.2 事务 / 4.3 招募）",
+        "回复咨询",
+        "其他（纪要 2023、道歉 2008、辞职 2005、申请 2023）"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/4c/4cd9d0483f2adfb6a7abcfde5440b1642eee645268e666a75fe7eb659f246e6c/@大道至简Loru 小作文(1).pdf",
+      "edition": "2026（内页标注）"
+    },
+    {
+      "id": "02",
+      "file": "sources/02-大道至简Loru-大作文.pdf",
+      "title": "大道至简Loru 2026考研英语一 · 大作文",
+      "category": "大作文",
+      "year": "2026",
+      "pages": 106,
+      "bytes": 5718990,
+      "sha256": "e76f4b8ff63ca8982cb3c9fb97c86a01edbc904b20036f3b1d8b6a184c150e78",
+      "text": "text/02-大道至简Loru-大作文.txt",
+      "text_chars": 110963,
+      "scope": "按真题年份拆段：首段描述图 / 中段阐释 / 尾段评论 + 完整范文（2011 起逐年）",
+      "outline": [
+        "写作备考指导思想",
+        "练习时间建议",
+        "2011 社会现象-消极 … 各年真题（每套：首段/中间段/结尾段/完整范文）"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/e7/e76f4b8ff63ca8982cb3c9fb97c86a01edbc904b20036f3b1d8b6a184c150e78/@大道至简Loru 大作文(1).pdf",
+      "edition": "2026（内页标注）"
+    },
+    {
+      "id": "03",
+      "file": "sources/03-大道至简Loru-大作文话题语料补充.pdf",
+      "title": "大道至简Loru · 大作文话题语料补充",
+      "category": "大作文语料",
+      "year": "2026",
+      "pages": 51,
+      "bytes": 7662408,
+      "sha256": "9a44794f0172ea488986ea5a5855640d93a74f2364f46fda390a7a9a20aa76ab",
+      "text": "text/03-大道至简Loru-大作文话题语料补充.txt",
+      "text_chars": 42246,
+      "scope": "个人品质模板（首/中/尾段）+ 积极社会现象语料 + 科技(AI)语料",
+      "outline": [
+        "一、个人品质模板总结（首段 / 中间段 / 结尾段）",
+        "二、积极社会现象语料（原因 / 对个人影响 / 对社会影响）",
+        "三、科技话题（AI）语料（关键词/优势/劣势/消极影响/解决方案）"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/9a/9a44794f0172ea488986ea5a5855640d93a74f2364f46fda390a7a9a20aa76ab/@大道至简Loru 大作文话题语料补充(1).pdf",
+      "edition": "2026（内页标注）"
+    },
+    {
+      "id": "04",
+      "file": "sources/04-大道至简Loru-大作文首段.pdf",
+      "title": "大道至简Loru · 大作文首段",
+      "category": "大作文首段",
+      "year": "2026",
+      "pages": 52,
+      "bytes": 4434542,
+      "sha256": "d8bb7b1f3e139a27c54a3d6f0733875885ccfeb8792b9c77ac193154e79d5bc7",
+      "text": "text/04-大道至简Loru-大作文首段.txt",
+      "text_chars": 29516,
+      "scope": "首段写法的分类手册：单图/双图/图表/材料作文，含图表描述词汇表",
+      "outline": [
+        "一、单图无对话（多主体强交互 / 有人物无交互 / 无人物）",
+        "二、单图有对话",
+        "三、双图",
+        "四、图表（词汇·静态·动态）",
+        "五、材料作文（2023 大纲新增）"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/d8/d8bb7b1f3e139a27c54a3d6f0733875885ccfeb8792b9c77ac193154e79d5bc7/@大道至简Loru 大作文首段(1).pdf",
+      "edition": "2026（内页标注）"
+    },
+    {
+      "id": "05",
+      "file": "sources/05-27考研英语大作文模板-英一英二通用.pdf",
+      "title": "AI归来 27考研英语大作文模板（英一英二通用）",
+      "category": "大作文",
+      "year": "2027",
+      "pages": 88,
+      "bytes": 2390421,
+      "sha256": "aca452378edc4f9a00572bdc1c82b285861041d20842733da5cf8f16aaee1883",
+      "text": "text/05-27考研英语大作文模板-英一英二通用.txt",
+      "text_chars": 76781,
+      "scope": "以「第一段/第二段/第三段」为骨架的通用模板，图表与图画两套首段，第二段原因123、第三段总结+措施+畅想",
+      "outline": [
+        "1 前言",
+        "2 概述（大纲/大作文/小作文/高分准则）",
+        "3.1 图表作文第一段",
+        "3.2 通用第二段：原因123",
+        "3.3 通用第三段：总结+措施+畅想",
+        "3.4 图画作文第一段",
+        "3.5 文字作文第一段"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/ac/aca452378edc4f9a00572bdc1c82b285861041d20842733da5cf8f16aaee1883/1.27考研英语大作文模板（英一英二通用）(1).pdf",
+      "edition": "27考研（文件名）"
+    },
+    {
+      "id": "06",
+      "file": "sources/06-27考研英语小作文模板-英一英二通用.pdf",
+      "title": "AI归来 27考研英语小作文模板（英一英二通用）",
+      "category": "小作文",
+      "year": "2027",
+      "pages": 34,
+      "bytes": 1543917,
+      "sha256": "237049bd08c0365caf9225adc0aa24ee99c1ef801526a46d0273cb885bf9093a",
+      "text": "text/06-27考研英语小作文模板-英一英二通用.txt",
+      "text_chars": 31179,
+      "scope": "书信/通知/纪要三类，每类拆到「第一句、第二句…」级别，附 50 个高频功能句",
+      "outline": [
+        "1 前言（大纲解析/应对策略/学习方法）",
+        "2.1 书信",
+        "2.2 通知=告示 notice",
+        "2.3 纪要"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/23/237049bd08c0365caf9225adc0aa24ee99c1ef801526a46d0273cb885bf9093a/2.27考研英语小作文模板（英一英二通用）(1).pdf",
+      "edition": "27考研（文件名）"
+    },
+    {
+      "id": "07",
+      "file": "sources/07-小作文16类-水木珞研.pdf",
+      "title": "小作文 16 类（水木珞研）",
+      "category": "小作文",
+      "year": "2027",
+      "pages": 17,
+      "bytes": 973011,
+      "sha256": "0ebfa06259df34ddca078c2d5648d646cb1f66ab910b43400136e92fc92aa77b",
+      "text": "text/07-小作文16类-水木珞研.txt",
+      "text_chars": 10659,
+      "scope": "16 类小作文各给三句骨架（写信目的 / 具体内容 / 收尾），最薄最快的一张表",
+      "outline": [
+        "辞职",
+        "请求",
+        "求职",
+        "推荐",
+        "申请",
+        "道歉",
+        "感谢",
+        "投诉",
+        "建议",
+        "咨询",
+        "邀请",
+        "祝贺 等 16 类"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/0e/0ebfa06259df34ddca078c2d5648d646cb1f66ab910b43400136e92fc92aa77b/2小作文16类 淘宝店：水木珞研.pdf",
+      "edition": "2025（内页标注）"
+    },
+    {
+      "id": "08",
+      "file": "sources/08-mmg-考研英语作文模板.pdf",
+      "title": "帕拉迪宇考研英语作文模板（mmg/宇家军调教版）",
+      "category": "大作文+小作文",
+      "year": "2027",
+      "pages": 56,
+      "bytes": 3777318,
+      "sha256": "ac69da16d9073ca8e24ae823b8588c02830a78d360acd2ee5a18a31fd34ee0ad",
+      "text": "text/08-mmg-考研英语作文模板.txt",
+      "text_chars": 54506,
+      "scope": "极简「背一段改几个词」路线：大作文各段万能 + 按话题（经济/校园/环境/体育/文化）分类，再给全套功能句库",
+      "outline": [
+        "一、英语一大作文",
+        "二、英二/英一大作文通用（+段落模板 2.1–2.7）",
+        "三、按题型首段（图画/静态/动态）与通用二段·尾段",
+        "四、功能句库（第一/二/三段 + 小作文格式）"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/ac/ac69da16d9073ca8e24ae823b8588c02830a78d360acd2ee5a18a31fd34ee0ad/mmg被宇家军调教后的考研英语作文模板(1).pdf",
+      "edition": "未标注"
+    },
+    {
+      "id": "09",
+      "file": "sources/09-主题词和各年换词表及思路.pdf",
+      "title": "主题词和各年换词表及思路",
+      "category": "主题词",
+      "year": "2027",
+      "pages": 17,
+      "bytes": 397566,
+      "sha256": "17f0867df85997fd37c84330f7377694b6e8ab2f8fc9d7e733ae0e7371bc5e07",
+      "text": "text/09-主题词和各年换词表及思路.txt",
+      "text_chars": 20102,
+      "scope": "历年真题「主题词三选一」换词表 + 英一/英二建议背诵顺序，是上面所有模板的填空词源",
+      "outline": [
+        "英二建议顺序",
+        "英一建议顺序",
+        "逐年真题主题词与替换词（2010 起）"
+      ],
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/17/17f0867df85997fd37c84330f7377694b6e8ab2f8fc9d7e733ae0e7371bc5e07/主题词和各年换词表及思路(1).pdf",
+      "edition": "未标注"
+    }
+  ],
+  "extra_assets": [
+    {
+      "id": "exam2005-2026",
+      "path": "真题2005-2026/",
+      "type": "真题库",
+      "content": "39 套试卷 / 78 道作文题（2005—2009 分卷前 5 套；2010—2026 英一英二各 17 套）",
+      "files": 219,
+      "bytes": 72489984,
+      "entry": [
+        "README.md",
+        "离线浏览.html",
+        "全部题干检索.md",
+        "题目数据.json",
+        "主题索引.json",
+        "来源与版本说明.md",
+        "核查/完整性报告.json"
+      ],
+      "note": "得意英语第三方公开真题 PDF，非官方核定原卷；题图由 PDF 作文区域直接渲染，未重绘；已核对 39 套 A/B 齐全，未逐字校勘。",
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/d4/d4fa0275f3702cd3bfdf0e552ca660cb101969dc642aec38d231a28cd318dac2/历年作文真题（2005—2026）.zip",
+      "sha256_zip": "d4fa0275f3702cd3bfdf0e552ca660cb101969dc642aec38d231a28cd318dac2"
+    },
+    {
+      "id": "prompt-essay1-review",
+      "path": "prompts/考研英语一作文批改-可复用Prompt.md",
+      "type": "批改Prompt",
+      "content": "152 行；定档+参考分数、审题篇章分析、逐句分析（5 类标签）、保留原意修改版、高分参考版、迁移练习",
+      "sha256": "3cd63e8ee8ae44ee90659c6f462e7a0d2b142b5e478c8af81e007a2fbf096410",
+      "source_attachment": "/home/kylaan/.dsh/attachments/v1/files/3c/3cd63e8ee8ae44ee90659c6f462e7a0d2b142b5e478c8af81e007a2fbf096410/考研英语一作文批改-可复用Prompt.md"
+    }
+  ],
+  "updated": "2026-11-06T07:11:07+00:00"
+}
